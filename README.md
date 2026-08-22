@@ -1,22 +1,17 @@
-<h1 align="center">Hi there, I'm Shengxuan Qiu 👋</h1>
+<h2 align="center">👋 Hi there! I'm Shengxuan</h2>
+
+<div align="center">
+
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Shengxuan%20Qiu-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=n-Z993YAAAAJ&hl=en)
+[![Email](https://img.shields.io/badge/Email-qiusx%40stu.pku.edu.cn-4B5563?style=flat-square)](mailto:qiusx@stu.pku.edu.cn)
+[![GitHub](https://img.shields.io/badge/GitHub-ShengxuanQiu-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ShengxuanQiu)
+
+</div>
+
+I'm an undergraduate student at **PKU EECS**. After graduation, I will pursue my PhD at the **PKU SEC Lab**. My research interests include **AI Systems, LLM Inference & Serving, Efficient Reasoning, Multi-Agent Systems, and Computer Architecture**.
 
 <p align="center">
-  <b>Undergrad Student @ PKU EECS</b><br/>
-  Peking University
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=AI+Systems+%26+LLM+Inference;LLM+Serving+%26+Efficient+Reasoning;Computer+Architecture+for+AI&center=true&width=760&height=45" alt="Research Interests" />
-</p>
-
-<p align="center">
-  <a href="https://scholar.google.com/citations?user=n-Z993YAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" />
-  </a>
-  <a href="mailto:qiusx@stu.pku.edu.cn">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/ShengxuanQiu">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <img src="./images/shinchan.gif" alt="Shin-chan 1" width="110" />
+  <img src="./images/shinchan.gif" alt="Shin-chan 2" width="110" />
+  <img src="./images/shinchan.gif" alt="Shin-chan 3" width="110" />
 </p>
