@@ -10,15 +10,13 @@
 </p>
 
 <p align="center">
+  <a href="https://scholar.google.com/citations?user=n-Z993YAAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" />
+  </a>
   <a href="mailto:qiusx@stu.pku.edu.cn">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/ShengxuanQiu">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
-
-<p align="center">
-  <b>Research Interests</b><br/>
-  AI Systems · LLM Inference & Serving · Efficient Reasoning · Computer Architecture
 </p>
